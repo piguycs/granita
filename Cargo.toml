@@ -1,0 +1,17 @@
+[workspace]
+members = [
+    "granita",
+    "granita-core",
+]
+resolver = "3"
+
+[workspace.dependencies]
+anyhow = { version = "1" }
+env_logger = { version = "0.11" }
+log = { version = "0.4" }
+mlua = { version = "0.12", features = ["lua55"] }
+smithay-client-toolkit = "0.21"
+wayland-client = { version = "0.31.15" }
+
+granita-core = { path = "granita-core" }
+granita = { path = "granita" }

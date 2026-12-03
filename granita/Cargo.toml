@@ -1,0 +1,12 @@
+[package]
+name = "granita"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-3.0-only"
+
+[dependencies]
+anyhow = { workspace = true }
+wayland-client = { workspace = true }
+env_logger = { workspace = true }
+
+granita-core = { workspace = true }
